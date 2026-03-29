@@ -1,0 +1,33 @@
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Python environment files
+.env
+
+# Model files (optional if large)
+*.pkl
+*.joblib
+
+# Dataset files (optional if large)
+data/
+
+# VS Code settings
+.vscode/
+
+# Logs
+*.log
